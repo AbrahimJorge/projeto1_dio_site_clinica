@@ -1,0 +1,433 @@
+html, body {
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    display: flex;
+    margin: 0 auto;
+}
+
+.menu {
+  background: rgb(0, 255, 123);
+  padding: 0px 0px 0px 0px;
+}
+
+.main {
+    display: flex;
+    flex-flow: column;
+}
+
+.header {
+    background-color: rgb(5, 108, 108);
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+        url(./resources/header_1.webp);
+}
+
+.header2 {
+    background-color: rgb(5, 108, 108);
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+        url(./resources/header_2.webp);
+
+    background-position: center;
+}
+
+.header3 {
+    background-color: rgb(5, 108, 108);
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+        url(./resources/header_4.webp);
+
+    background-position: center;
+}
+
+.header4 {
+    background-color: rgb(5, 108, 108);
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+        url(./resources/header_3.webp);
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.content {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url(https://img.freepik.com/free-photo/top-view-paper-paw-print-bone-with-stethoscope-planet-earth-animal-day_23-2148668868.jpg?semt=ais_hybrid&w=740&q=80);
+    color: white;
+    min-height: 300px;
+    padding: 20px;
+}
+
+.content2 {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url(https://thumbs.dreamstime.com/b/veterin%C3%A1rio-macho-se-posiciona-com-rato-branco-em-%C3%B3culos-de-m%C3%A1scara-e-estetosc%C3%B3pio-fundo-amarelo-copispace-m%C3%A9dico-do-sexo-200907810.jpg);
+    color: white;
+    min-height: 300px;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.content3 {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url(https://thumbs.dreamstime.com/b/collie-e-estetosc%C3%B3pio-na-borda-do-c%C3%A3o-isolados-em-fundo-azul-c%C3%A3ozinho-recep%C3%A7%C3%A3o-no-m%C3%A9dico-veterin%C3%A1rio-cl%C3%ADnica-veterin%C3%A1ria-170023402.jpg);
+    color: white;
+    min-height: 300px;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.content4 {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url(https://png.pngtree.com/background/20250107/original/pngtree-seamless-vector-texture-pattern-veterinary-clinic-theme-picture-image_15246901.jpg);
+    color: white;
+    min-height: 300px;
+    padding: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.footer {
+    background-color: rgb(14, 108, 125);
+    min-height: 60px;
+}
+
+.main_imgs{
+    border-radius: 5px;
+    border: 3px solid white;
+    margin: 1em 15em; 
+}
+
+.img_footer{
+    margin: 15px 0px 0px 50px;
+}
+
+.menu_list {
+  margin: 0;
+  padding: 0;
+}
+
+.menu_tag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 10px;
+  text-decoration: none;
+  color: white;
+  background: rgba(0, 0, 0, 0.18);
+  border: 2px solid white;
+}
+
+.menu_tag:hover {
+  background: rgba(0, 0, 0, 0.28);
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+.menu_icon {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  padding: 8px;
+  border-radius: 50%;
+  border: 3px solid white;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.menu_text {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+}
+
+.destaque{
+    color: aqua;
+}
+.destaque2{
+    color: yellow;
+}
+.destaque3{
+    color: rgb(93, 166, 255);
+}
+.destaque4{
+    color: rgb(0, 255, 106);
+}
+
+.strong1{
+    color:aquamarine
+}
+
+.strong2{
+    color:yellow
+}
+
+.mark1{
+    color: black;
+    background-color: aquamarine;
+}
+
+.mark2{
+    color: black;
+    background-color: yellow;
+}
+
+#main_title{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 650;
+    font-size:100px;
+    margin: 0em;
+    color: white;
+    text-align: center;
+}
+
+#initial_text{
+    background-color: rgb(10, 10, 10, 50%);
+    border-radius: 50px;
+    padding: 10px 30px;
+    border: 3px dotted  white;
+}
+
+#initial_text2{
+    background-color: rgb(10, 10, 10, 50%);
+    border-radius: 50px;
+    padding: 10px 30px;
+    border: 3px dotted white;
+}
+
+#initial_text3{
+    background-color: rgb(10, 10, 10, 50%);
+    border-radius: 50px;
+    padding: 10px 30px;
+    border: 3px dotted white;
+}
+
+#initial_text4{
+    background-color: rgb(10, 10, 10, 50%);
+    border-radius: 50px;
+    padding: 10px 30px;
+    border: 3px dotted white;
+}
+
+blockquote{
+    color: white;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+label{
+    text-align: center;
+    color: white;
+    margin: 50px 50px 50px 0px;
+}
+
+ul{
+    list-style: none;
+}
+
+table{
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+th, td{
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+    color: black;
+}   
+
+th{
+    background-color: #7fffd4;
+    font-size: 16px;
+}
+
+tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+tr:hover{
+    background-color: #e6fff7;
+}
+
+td:first-child{
+    font-weight: bold;
+    text-align: left;
+}
+
+.contact_wrap{
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact_cards{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.contact_card{
+  background: rgba(10, 10, 10, 0.50);
+  border: 3px dotted white;
+  border-radius: 24px;
+  padding: 16px 18px;
+}
+
+.contact_card h3{
+  margin: 0 0 10px 0;
+  color: white;
+  text-align: center;
+}
+
+.contact_card p{
+  margin: 0;
+  color: white;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.contact_map_box{
+  background: rgba(10, 10, 10, 0.50);
+  border: 3px dotted white;
+  border-radius: 24px;
+  padding: 16px 18px;
+}
+
+.contact_map_box h3{
+  margin: 0 0 12px 0;
+  color: white;
+  text-align: center;
+}
+
+.contact_map{
+  width: 100%;
+  height: 340px;
+  border: 3px solid white;
+  border-radius: 16px;
+}
+
+.contact_form_box{
+  background: rgba(10, 10, 10, 0.50);
+  border: 3px dotted white;
+  border-radius: 24px;
+  padding: 16px 18px;
+}
+
+.contact_form_box h3{
+  margin: 0 0 12px 0;
+  color: white;
+  text-align: center;
+}
+
+.contact_form{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form_row{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form_label{
+  color: white;
+  font-weight: bold;
+  text-align: left;
+}
+
+.form_input,
+.form_textarea{
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 2px solid rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.92);
+  color: black;
+  font-size: 15px;
+}
+
+.form_input:focus,
+.form_textarea:focus{
+  outline: none;
+  border-color: aqua;
+  box-shadow: 0 0 0 3px rgba(0, 255, 255, 0.25);
+}
+
+.form_actions{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.btn_primary,
+.btn_secondary{
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 2px solid white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn_primary{
+  background: aqua;
+  color: black;
+}
+
+.btn_primary:hover{
+  filter: brightness(0.95);
+}
+
+.btn_secondary{
+  background: rgba(255,255,255,0.18);
+  color: white;
+}
+
+.btn_secondary:hover{
+  background: rgba(255,255,255,0.28);
+}
+
+.strong2{
+  color: aquamarine;
+}
+
+.mark2{
+  color: black;
+  background-color: aquamarine;
+}
+
+@media (max-width: 900px){
+  .contact_cards{
+    grid-template-columns: 1fr;
+  }
+}

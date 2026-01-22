@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul class="menu_list">
+            <li>
+                <a class="menu_tag" href="./index.html">
+                <img class="menu_icon" src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Início">
+                <span class="menu_text">Página Inicial</span>
+                </a>
+            </li>
+
+            <li>
+                <a class="menu_tag" href="./sobre.html">
+                <img class="menu_icon" src="https://cdn-icons-png.flaticon.com/512/1946/1946429.png" alt="Sobre">
+                <span class="menu_text">Sobre Nós</span>
+                </a>
+            </li>
+
+            <li>
+                <a class="menu_tag" href="./atendimento.html">
+                <img class="menu_icon" src="https://cdn-icons-png.flaticon.com/512/61/61112.png" alt="Horários">
+                <span class="menu_text">Horário de Atendimento</span>
+                </a>
+            </li>
+
+            <li>
+                <a class="menu_tag" href="./contato.html">
+                <img class="menu_icon" src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="Contato">
+                <span class="menu_text">Contato</span>
+                </a>
+            </li>
+            </ul>
+
+        </div>
+
+        <div class="main">
+            <div class="header4">
+                <!--Header-->
+                <!-- Aqui vai o seu header -->
+                <h1 id="main_title"><u>Clínica <span class="destaque4">Pet</span>Lovers</u></h1>
+                <blockquote><i><b>"Onde seu <span class="destaque4">pet</span> ganha <span class="destaque4">amor incondicional"</span></b></i></blockquote>
+            </div>
+            
+            <hr>
+
+            <div class="content4">
+                <!--Content-->
+                <!-- Aqui vai o seu conteúdo --> 
+                <div id="initial_text">
+                    <h2>Entre em contato</h2>               
+                    <div class="contact_wrap">
+                        <p>Estamos sempre prontos para atender você e seu pet. Para agendar consultas, esclarecer dúvidas ou obter mais informações 
+                            sobre nossos serviços, entre em contato pelos telefones disponíveis ou envie uma mensagem pelo formulário abaixo. 
+                            Nossa equipe retornará o mais breve possível, oferecendo um atendimento atencioso, claro e de confiança</p>
+                    <div class="contact_cards">
+                        <div class="contact_card">
+                        <h3>Contato</h3>
+                        <p>
+                            <strong class="strong2">Telefone:</strong> (92) 9247-4499<br>
+                            <strong class="strong2">WhatsApp:</strong> (92) 99247-4899<br>
+                            <strong class="strong2">E-mail:</strong> contato@petlovers.com.br
+                        </p>
+                        </div>
+
+                        <div class="contact_card">
+                        <h3>Endereço</h3>
+                        <p>
+                            <strong class="strong2">Clínica Petlovers</strong><br>
+                            Rua das Patinhas, 123 - Centro<br>
+                            Manaus - AM, 69000-000<br>
+                            <u><mark class="mark2">Ponto de referência:</mark></u> Próximo à Praça Central
+                        </p>
+                        </div>
+                    </div>
+
+                    <div class="contact_map_box">
+                        <h3>Como Chegar</h3>
+                        <iframe
+                        class="contact_map"
+                        src="https://www.google.com/maps?q=Manaus%20AM%20Centro&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <div class="contact_form_box">
+                        <h3>Fale Conosco</h3>
+
+                        <form class="contact_form">
+                        <div class="form_row">
+                            <label class="form_label" for="nome">Nome</label>
+                            <input class="form_input" type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                        </div>
+
+                        <div class="form_row">
+                            <label class="form_label" for="email">E-mail</label>
+                            <input class="form_input" type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                        </div>
+
+                        <div class="form_row">
+                            <label class="form_label" for="assunto">Assunto</label>
+                            <input class="form_input" type="text" id="assunto" name="assunto" placeholder="Ex.: Agendamento, dúvidas, orçamento" required>
+                        </div>
+
+                        <div class="form_row">
+                            <label class="form_label" for="mensagem">Mensagem</label>
+                            <textarea class="form_textarea" id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem..." required></textarea>
+                        </div>
+
+                        <div class="form_actions">
+                            <button class="btn_primary" type="submit">Enviar</button>
+                            <button class="btn_secondary" type="reset">Limpar</button>
+                        </div>
+                        </form>
+
+                    </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <!-- Footer -->
+                <!-- Aqui vai o seu rodapé -->
+                <b>
+                <img class="img_footer" src="https://png.pngtree.com/png-vector/20221018/ourmid/pngtree-whatsapp-mobile-software-icon-png-image_6315991.png" width="20px">
+                <labeL>Whatsapp: (92)99247-4899</labeL>
+
+                <img class="img_footer" src="https://static.vecteezy.com/system/resources/thumbnails/014/441/078/small/phone-call-icon-design-in-blue-circle-png.png" width="20px">
+                <labeL>Telefone : 9247-4499</labeL>
+
+                <img class="img_footer" src="https://png.pngtree.com/png-vector/20221018/ourmid/pngtree-instagram-icon-png-image_6315974.png" width="20px">
+                <labeL>Instagram: @petloversofccomctz</labeL>
+                </b>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
